@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+
+# Data & models
+data/
+models/
+
+# PyCharm / IDE
+.idea/
